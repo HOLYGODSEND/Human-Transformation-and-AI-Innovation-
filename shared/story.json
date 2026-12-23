@@ -1,0 +1,58 @@
+{
+  "builder-arrival": {
+    "npcId": "builder",
+    "text": "The Builder studies a loose hinge beside the workshop door. “Before reaching for a tool, what do you notice?”",
+    "choices": [
+      { "id": "inspect", "label": "Check the hinge and frame before choosing a repair.", "nextNodeId": "builder-inspect", "traitChanges": { "discernment": 1, "craftsmanship": 1 } },
+      { "id": "rush", "label": "Tighten everything quickly and see what happens.", "nextNodeId": "builder-rush", "traitChanges": { "craftsmanship": -1 } }
+    ]
+  },
+  "builder-inspect": {
+    "npcId": "builder",
+    "text": "“Good work starts with a clear diagnosis. The hinge is sound; one screw has worked loose.”",
+    "choices": [
+      { "id": "repair-carefully", "label": "Support the door, then tighten the screw gently.", "nextNodeId": "builder-finish", "traitChanges": { "craftsmanship": 1 } },
+      { "id": "ask-first", "label": "Ask the owner before changing anything.", "nextNodeId": "builder-finish", "traitChanges": { "discernment": 1 } }
+    ]
+  },
+  "builder-rush": {
+    "npcId": "builder",
+    "text": "The door catches. The Builder pauses: “A quick fix can hide the actual problem. Let’s inspect before we try again.”",
+    "choices": [
+      { "id": "reassess", "label": "Stop and inspect the frame.", "nextNodeId": "builder-inspect", "traitChanges": { "discernment": 1 } }
+    ]
+  },
+  "builder-finish": {
+    "npcId": "builder",
+    "text": "The hinge sits square again. “Care, patience, and a sound plan are tools too.”",
+    "choices": []
+  },
+  "chronicler-arrival": {
+    "npcId": "chronicler",
+    "text": "The Chronicler opens a star-marked book. “A brilliant new tool offers a shortcut. What question comes first?”",
+    "choices": [
+      { "id": "consider-impact", "label": "Who benefits, and who could be harmed?", "nextNodeId": "chronicler-impact", "traitChanges": { "discernment": 1, "innovationStewardship": 1 } },
+      { "id": "choose-speed", "label": "How quickly can it be launched?", "nextNodeId": "chronicler-speed", "traitChanges": { "innovationStewardship": -1 } }
+    ]
+  },
+  "chronicler-impact": {
+    "npcId": "chronicler",
+    "text": "“That question gives innovation a compass. Now ask what evidence would change your mind.”",
+    "choices": [
+      { "id": "seek-evidence", "label": "Gather evidence and invite affected people to respond.", "nextNodeId": "chronicler-finish", "traitChanges": { "discernment": 1, "innovationStewardship": 1 } },
+      { "id": "document-uncertainty", "label": "Record what is still uncertain before deciding.", "nextNodeId": "chronicler-finish", "traitChanges": { "discernment": 1 } }
+    ]
+  },
+  "chronicler-speed": {
+    "npcId": "chronicler",
+    "text": "“Speed has its place, but haste can make others bear unseen costs. Will you pause to weigh them?”",
+    "choices": [
+      { "id": "pause", "label": "Pause and consider who is affected.", "nextNodeId": "chronicler-impact", "traitChanges": { "discernment": 1 } }
+    ]
+  },
+  "chronicler-finish": {
+    "npcId": "chronicler",
+    "text": "The Chronicler closes the book. “Wisdom is not certainty; it is care joined to honest inquiry.”",
+    "choices": []
+  }
+}

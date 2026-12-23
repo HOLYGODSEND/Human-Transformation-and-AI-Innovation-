@@ -1,0 +1,37 @@
+{
+  "name": "human-transformation-and-ai-innovation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch server/src/index.ts",
+    "build": "tsc -p server/tsconfig.json",
+    "typecheck": "tsc --noEmit -p server/tsconfig.json",
+    "lint": "eslint server/src server/test",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate --config=server/drizzle.config.ts",
+    "db:migrate": "tsx server/src/migrate.ts"
+  },
+  "dependencies": {
+    "@fastify/websocket": "^11.1.0",
+    "drizzle-orm": "^0.45.2",
+    "fastify": "^5.6.0",
+    "pg": "^8.16.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/node": "^22.18.0",
+    "@types/pg": "^8.15.5",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^9.36.0",
+    "globals": "^16.4.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.44.0",
+    "vitest": "^5.1.2"
+  }
+}
