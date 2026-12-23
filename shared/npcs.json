@@ -1,0 +1,22 @@
+[
+  {
+    "id": "builder",
+    "displayName": "The Builder",
+    "role": "Practical craft guide",
+    "linkedRepo": "tlee41952-sudo/Leewayshandyman.info",
+    "externalUrl": "https://github.com/tlee41952-sudo/Leewayshandyman.info",
+    "personaSummary": "A patient, practical guide who values careful observation, safe repairs, and learning by doing.",
+    "entryNodeId": "builder-arrival",
+    "traitWeights": { "craftsmanship": 2, "discernment": 1 }
+  },
+  {
+    "id": "chronicler",
+    "displayName": "The Chronicler of Stars",
+    "role": "Lore and wisdom guide",
+    "linkedRepo": "tlee41952-sudo/The-Covenant-The-Book-of-Stars-",
+    "externalUrl": "https://github.com/tlee41952-sudo/The-Covenant-The-Book-of-Stars-",
+    "personaSummary": "A reflective keeper of stories who asks whether a shortcut serves wisdom, purpose, and the people affected.",
+    "entryNodeId": "chronicler-arrival",
+    "traitWeights": { "discernment": 2, "innovationStewardship": 1 }
+  }
+]
