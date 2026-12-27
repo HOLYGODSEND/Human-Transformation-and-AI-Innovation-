@@ -4,7 +4,7 @@ A small, choice-driven story about practical craft, wisdom, and responsible AI. 
 
 ## Play the Godot slice
 
-Open `game/project.godot` with Godot 4.4 or newer and run the project. The hub is playable without a server; dialogue choices update the visible traits on screen. To use server dialogue, start the API as described below, then set the `GAME_API_URL` environment variable before launching Godot (default: `http://127.0.0.1:3000`).
+Open the repository-root `project.godot` with Godot 4.4 or newer and run the project. The hub is playable without a server; dialogue choices update the visible traits on screen. To use server dialogue, start the API as described below, then set the `GAME_API_URL` environment variable before launching Godot (default: `http://127.0.0.1:3000`).
 
 ## Run the API
 

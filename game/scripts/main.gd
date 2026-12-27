@@ -29,8 +29,8 @@ func _ready() -> void:
 	api_url = OS.get_environment("GAME_API_URL").trim_suffix("/")
 	if api_url.is_empty():
 		api_url = "http://127.0.0.1:3000"
-	var npc_data := _read_json("res://shared/npcs.json")
-	var story_data := _read_json("res://shared/story.json")
+	var npc_data: Variant = _read_json("res://shared/npcs.json")
+	var story_data: Variant = _read_json("res://shared/story.json")
 	if not npc_data is Array or not story_data is Dictionary:
 		push_error("Shared NPC or story data could not be loaded.")
 		return
